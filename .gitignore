@@ -1,0 +1,22 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# Save files (user data)
+save.txt
+
+# Windows
+nul
